@@ -83,6 +83,9 @@ const Login = () => {
             Welcome Back
           </h1>
           <p className="text-sm text-slate-400">Log in to manage your cart and view orders.</p>
+          <div className="mt-3 p-3 bg-amber-500/10 border border-amber-500/20 rounded-xl text-xs text-amber-500 text-center font-medium">
+            ⚠️ <strong>Demo Mode:</strong> This is a frontend-only mock website. Please do not enter real email addresses or passwords.
+          </div>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-5">
